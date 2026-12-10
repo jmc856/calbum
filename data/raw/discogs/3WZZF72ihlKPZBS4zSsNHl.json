@@ -1,0 +1,3076 @@
+{
+  "step": "search",
+  "query": {
+    "upc": "00199957766166",
+    "artist": "Olivia Rodrigo",
+    "title": "you seem pretty sad for a girl so in love",
+    "year": 2026
+  },
+  "results": [
+    {
+      "id": 38420610,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love",
+      "master_id": 4253262,
+      "genre": [
+        "Pop"
+      ],
+      "style": [],
+      "country": "Argentina",
+      "year": "2026",
+      "format": [
+        "CD",
+        "Album"
+      ],
+      "label": [
+        "Geffen Records",
+        "Universal Music Group"
+      ],
+      "type": "release",
+      "barcode": [
+        "199957737678"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/38420610-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+      "catno": "199957737678",
+      "thumb": "https://i.discogs.com/aBh1GXLaQ2iZv5zfc-PsgsT9OIE7jdJuNhCjRQiQA9k/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NDIw/NjEwLTE3ODkzMjM4/ODMtNTE1MS5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/f4_48530F2u1IWbVIkWj4knWNzbxfaPsCwdQg1tSs1w/rs:fit/g:sm/q:90/h:538/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NDIw/NjEwLTE3ODkzMjM4/ODMtNTE1MS5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/38420610",
+      "community": {
+        "want": 16,
+        "have": 14
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "CD",
+          "qty": "1",
+          "descriptions": [
+            "Album"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37622004,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love",
+      "master_id": 4253262,
+      "genre": [
+        "Pop"
+      ],
+      "style": [],
+      "country": "Europe",
+      "year": "2026",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album"
+      ],
+      "label": [
+        "Geffen Records",
+        "Olivia Rodrigo",
+        "Olivia Rodrigo",
+        "Geffen Records",
+        "Universal International Music B.V.",
+        "GZ Media"
+      ],
+      "type": "release",
+      "barcode": [
+        "199957655996",
+        "LC 07266",
+        "BIEM/SDRM",
+        "316504E1/AM  02556993  2554361  0199957611336-A",
+        "316504E2/BE 02556083  0199957611336-B"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/37622004-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+      "catno": "00199957611336",
+      "thumb": "https://i.discogs.com/SGt_DzOfUC7GTUvCLYLRl_Y0EaRHIitznh1qSgjHZR8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjIy/MDA0LTE3ODE0NDk0/NjUtOTI3OS5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/npRkzLY0euULDsrIBNemUyO1OUvjqTIWNmFvxFYsVio/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjIy/MDA0LTE3ODE0NDk0/NjUtOTI3OS5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/37622004",
+      "community": {
+        "want": 209,
+        "have": 1208
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "180-gram",
+          "descriptions": [
+            "LP",
+            "Album"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37609869,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love",
+      "master_id": 4253262,
+      "genre": [
+        "Rock",
+        "Pop"
+      ],
+      "style": [
+        "Soft Rock",
+        "Pop Rock",
+        "Indie Pop"
+      ],
+      "country": "US",
+      "year": "2026",
+      "format": [
+        "CD",
+        "Album",
+        "Stereo"
+      ],
+      "label": [
+        "Geffen Records",
+        "Geffen Records",
+        "Target",
+        "UMG Commercial Services",
+        "Olivia Rodrigo",
+        "Olivia Rodrigo",
+        "Geffen Records",
+        "Conectiv, Guadalajara, Mexico",
+        "Conectiv, Guadalajara, Mexico",
+        "Sterling Sound"
+      ],
+      "type": "release",
+      "barcode": [
+        "1 99957 73768 5",
+        "199957737685",
+        "(1320662) 00199957737678 01 0001",
+        "IFPI LV77",
+        "IFPI KKTY",
+        "(1320662) 00199957737678 09 0001",
+        "IFPI LV77",
+        "IFPI KKV2",
+        "(1320662) 00199957737678 02 0001",
+        "IFPI LV77",
+        "IFPI KK3K"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/37609869-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+      "catno": "199957737685",
+      "thumb": "https://i.discogs.com/fODw199VwJX3BLbx_XxI6bCB5cVFzJF7CINLagu2h3k/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjA5/ODY5LTE3ODE0MDQ3/NDAtMjI1MC5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/f9MChRh4F3m4_6fKTlCcuPuIYWRVO5OdnE7tKZMiCuc/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjA5/ODY5LTE3ODE0MDQ3/NDAtMjI1MC5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/37609869",
+      "community": {
+        "want": 153,
+        "have": 1136
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "CD",
+          "qty": "1",
+          "text": "Alt Cover",
+          "descriptions": [
+            "Album",
+            "Stereo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37607685,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love",
+      "master_id": 4253262,
+      "genre": [
+        "Pop"
+      ],
+      "style": [],
+      "country": "Europe",
+      "year": "2026",
+      "format": [
+        "Cassette",
+        "Album"
+      ],
+      "label": [
+        "Geffen Records",
+        "Olivia Rodrigo",
+        "Olivia Rodrigo",
+        "Geffen Records",
+        "Universal International Music B.V."
+      ],
+      "type": "release",
+      "barcode": [
+        "1 9995773763 0",
+        "199957737630",
+        "LC 07266",
+        "BIEM/SDRM"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/37607685-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+      "catno": "00199957737630",
+      "thumb": "https://i.discogs.com/C8hriDyHmMtrLKORodb5CMAPTmX_OUspKiMQgs8A8sA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjA3/Njg1LTE3ODIwOTQw/NzktNDAyNC5wbmc.jpeg",
+      "cover_image": "https://i.discogs.com/JggYt10Gqh-31UF7K1ngcEVmyNjaJuYP7vPZ0rTnpVA/rs:fit/g:sm/q:90/h:979/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjA3/Njg1LTE3ODIwOTQw/NzktNDAyNC5wbmc.jpeg",
+      "resource_url": "https://api.discogs.com/releases/37607685",
+      "community": {
+        "want": 84,
+        "have": 292
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Cassette",
+          "qty": "1",
+          "text": "Baby Blue",
+          "descriptions": [
+            "Album"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37603776,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love",
+      "master_id": 4253262,
+      "genre": [
+        "Pop"
+      ],
+      "style": [],
+      "country": "Australia",
+      "year": "2026",
+      "format": [
+        "CD",
+        "Album",
+        "Special Edition"
+      ],
+      "label": [
+        "Geffen Records",
+        "Olivia Rodrigo",
+        "Olivia Rodrigo",
+        "Geffen Records"
+      ],
+      "type": "release",
+      "barcode": [
+        "1 99957 95275 0",
+        "199957952750",
+        "1 9957 73764 7",
+        "19957737647",
+        "[Universal logo] 5773767 [Universal logo] AQ59948-01 manufactured by optimal media GmbH",
+        "IFPI L578",
+        "IFPI 9753",
+        " LC 07266",
+        "BIEM/SDRM"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/37603776-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+      "catno": "199957737647",
+      "thumb": "https://i.discogs.com/gkiraiZNpZnMdJVm2QPA1TXcGKSBarBM7eVW-KDqdaI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjAz/Nzc2LTE3ODYzNDU2/NDQtOTc5Ni5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/r24ouLcipSY1rmx7kz7gn60mVfkPBGzHUo26jIRZfUk/rs:fit/g:sm/q:90/h:521/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjAz/Nzc2LTE3ODYzNDU2/NDQtOTc5Ni5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/37603776",
+      "community": {
+        "want": 62,
+        "have": 52
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "CD",
+          "qty": "1",
+          "descriptions": [
+            "Album",
+            "Special Edition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37685595,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love",
+      "master_id": 4253262,
+      "genre": [
+        "Pop"
+      ],
+      "style": [],
+      "country": "US",
+      "year": "2026",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Limited Edition"
+      ],
+      "label": [
+        "Geffen Records",
+        "Geffen Records",
+        "Olivia Rodrigo",
+        "Olivia Rodrigo",
+        "Geffen Records",
+        "Universal International Music B.V.",
+        "UMG Commercial Services",
+        "Target"
+      ],
+      "type": "release",
+      "barcode": [
+        "1 99957 61139 8",
+        "199957611398",
+        "1 99957 61133 6",
+        "199957611336",
+        "LC 07266",
+        "BIEM/SDRM",
+        "00199957611336-A",
+        "00199957611336-B"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/37685595-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+      "catno": "00199957611398",
+      "thumb": "https://i.discogs.com/ecIKw-FEJO3-Q0b-z1T7H4XavDx81l0ObNxFbmf-ho8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Njg1/NTk1LTE3ODIwNjI3/MjgtNjc2MS5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/ry7Uqe8oaOVoKfIQHfMFpeXasdWRwpSyq4cU0ZFmg_E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Njg1/NTk1LTE3ODIwNjI3/MjgtNjc2MS5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/37685595",
+      "community": {
+        "want": 142,
+        "have": 1088
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "White [Hope Like Snow]",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Limited Edition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37602615,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love",
+      "master_id": 4253262,
+      "genre": [
+        "Pop"
+      ],
+      "style": [],
+      "country": "US",
+      "year": "2026",
+      "format": [
+        "CD",
+        "Album"
+      ],
+      "label": [
+        "Geffen Records",
+        "UMG Commercial Services",
+        "Olivia Rodrigo",
+        "Olivia Rodrigo",
+        "Geffen Records",
+        "Conectiv, Guadalajara, Mexico",
+        "Conectiv, Guadalajara, Mexico"
+      ],
+      "type": "release",
+      "barcode": [
+        "1 99957 73767 8",
+        "199957737678",
+        "(1320662) 00199957737678 06 0001",
+        "IFPI LV77",
+        "IFPI KK3K",
+        "(1320662) 00199957737678 06 0001",
+        "IFPI LV77",
+        "IFPI KKV2"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/37602615-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+      "catno": "199957737678",
+      "thumb": "https://i.discogs.com/lj2KwvUuyT_2uVCxv8MXvop7f0jHokbQwVi6sOJ_H1E/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjAy/NjE1LTE3ODE0OTY4/NzEtMjQxMy5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/uMxajOAlslJ5OWhN7w9JyN073BZYCOoHZ664tywDkss/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjAy/NjE1LTE3ODE0OTY4/NzEtMjQxMy5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/37602615",
+      "community": {
+        "want": 252,
+        "have": 1351
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "CD",
+          "qty": "1",
+          "descriptions": [
+            "Album"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37604778,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love",
+      "master_id": 4253262,
+      "genre": [
+        "Pop"
+      ],
+      "style": [],
+      "country": "Worldwide",
+      "year": "2026",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album"
+      ],
+      "label": [
+        "Geffen Records",
+        "Olivia Rodrigo",
+        "Olivia Rodrigo",
+        "Geffen Records"
+      ],
+      "type": "release",
+      "barcode": [
+        "199957655996",
+        "0199957777568",
+        "LC 07266"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/37604778-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+      "catno": "00199957611336",
+      "thumb": "https://i.discogs.com/vH-wkxn-jxgRje66IbDhGcy60BilgRobo3G7binlh4s/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjA0/Nzc4LTE3ODEzNzA3/NDctODU5OC5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/T-WOZuOVpQqdQyqXMR3Wz0yl84g6gCWc1kEVpHs7664/rs:fit/g:sm/q:90/h:566/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjA0/Nzc4LTE3ODEzNzA3/NDctODU5OC5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/37604778",
+      "community": {
+        "want": 174,
+        "have": 1829
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "[Spark In The Dark], Signed Card",
+          "descriptions": [
+            "LP",
+            "Album"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37646880,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love",
+      "master_id": 4253262,
+      "genre": [
+        "Rock",
+        "Pop"
+      ],
+      "style": [
+        "Pop Rock"
+      ],
+      "country": "US",
+      "year": "2026",
+      "format": [
+        "CD",
+        "Album"
+      ],
+      "label": [
+        "Geffen Records",
+        "Geffen Records",
+        "UMG Commercial Services",
+        "Olivia Rodrigo",
+        "Olivia Rodrigo",
+        "Geffen Records",
+        "Conectiv, Guadalajara, Mexico",
+        "Conectiv, Guadalajara, Mexico"
+      ],
+      "type": "release",
+      "barcode": [
+        "199957737647",
+        "1 99957 73764 7",
+        "(1320662) 00199957737678 01 0001",
+        "IFPI LV77",
+        "IFPI KKV2"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/37646880-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+      "catno": "199957737647",
+      "thumb": "https://i.discogs.com/XTUfOawretsIaahVZuup1dXI7wd4GiAqR6jc8Q6Hw5c/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjQ2/ODgwLTE3ODIwMTk1/NDItOTI1NS5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/5B0X1W3YiCAVLY20siuy7foBV8f1-RRQkU_7dd3JU3M/rs:fit/g:sm/q:90/h:544/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjQ2/ODgwLTE3ODIwMTk1/NDItOTI1NS5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/37646880",
+      "community": {
+        "want": 81,
+        "have": 184
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "CD",
+          "qty": "1",
+          "text": "Exclusive, Gatefold",
+          "descriptions": [
+            "Album"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37606452,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love",
+      "master_id": 4253262,
+      "genre": [
+        "Rock",
+        "Pop"
+      ],
+      "style": [
+        "Indie Pop",
+        "Soft Rock",
+        "Pop Rock"
+      ],
+      "country": "USA, Canada & Europe",
+      "year": "2026",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Limited Edition",
+        "Stereo"
+      ],
+      "label": [
+        "Geffen Records",
+        "Geffen Records",
+        "Olivia Rodrigo",
+        "Olivia Rodrigo",
+        "Geffen Records",
+        "UMG Commercial Services",
+        "Universal International Music B.V.",
+        "GZ Media"
+      ],
+      "type": "release",
+      "barcode": [
+        "1 99957 57466 2",
+        "199957574662",
+        "BIEM/SDRM",
+        "00199957611336-A",
+        "00199957611336-B",
+        "316504E1/L 02545139 2541709 00199957611336-A",
+        "316504E2/K 02544118 2541724 00199957611336-B",
+        "316504E1/M 02545140 2541713 00199957611336-A",
+        "316504E2/S 02546319 2544729 00199957611336-B"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/37606452-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+      "catno": "00199957574662",
+      "thumb": "https://i.discogs.com/xk8axXwvOTS5O44v1QjZ37JqPH6P7QsRBF2actOo37g/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjA2/NDUyLTE3ODUyNDg5/NTgtMzIxMC5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/ylUJHbgKjPrO-l1tv24T6rs-IV3hdjeP5iZzS8l-o1Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjA2/NDUyLTE3ODUyNDg5/NTgtMzIxMC5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/37606452",
+      "community": {
+        "want": 1284,
+        "have": 6483
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "Blue Splatter [Static Lover], Pop Up Sleeve",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Limited Edition",
+            "Stereo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37593093,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love",
+      "master_id": 4253262,
+      "genre": [
+        "Rock",
+        "Pop"
+      ],
+      "style": [
+        "Indie Pop",
+        "Indie Rock",
+        "Pop Rock",
+        "New Wave"
+      ],
+      "country": "Worldwide",
+      "year": "2026",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album"
+      ],
+      "label": [
+        "Geffen Records",
+        "Universal International Music B.V.",
+        "Geffen Records",
+        "Olivia Rodrigo",
+        "Olivia Rodrigo",
+        "GZ Media"
+      ],
+      "type": "release",
+      "barcode": [
+        "1 99957 61133 6",
+        "199957611336",
+        "LC 07266",
+        "BIEM/SDRM",
+        "00199957611336-A 316504E1/BB 02554510 2554245",
+        "00199957611336-B 316504E2/AR 02552986",
+        "00199957611336-A 316504E1/R 02547842",
+        "00199957611336-B 316504E2/S 02545820 2544729"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/37593093-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+      "catno": "00199957611336",
+      "thumb": "https://i.discogs.com/6ZY1WRPOEDn7sFYwOTwz0H65aifwfZl8MrMxyOjN0-w/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTkz/MDkzLTE3ODg4MDY3/ODUtMzIzNS5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/4GMZvxDICEQ1xgrRUUH3hTzyFP30VViMK95oJoVTnS0/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTkz/MDkzLTE3ODg4MDY3/ODUtMzIzNS5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/37593093",
+      "community": {
+        "want": 925,
+        "have": 4506
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "Spark In The Dark, GZ Media",
+          "descriptions": [
+            "LP",
+            "Album"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 39151893,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love",
+      "master_id": 4253262,
+      "genre": [
+        "Pop"
+      ],
+      "style": [],
+      "country": "Europe",
+      "year": "2026",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Picture Disc"
+      ],
+      "label": [
+        "Geffen Records",
+        "Olivia Rodrigo",
+        "Olivia Rodrigo",
+        "Geffen Records",
+        "UMG Commercial Services",
+        "Universal International Music B.V."
+      ],
+      "type": "release",
+      "barcode": [
+        "199957611886",
+        "00199957611886-B"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/39151893-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+      "catno": "00199957611886",
+      "thumb": "",
+      "cover_image": "https://st.discogs.com/fb652f3de4ded60f22b2a2a0cad569a245f5625d/images/spacer.gif",
+      "resource_url": "https://api.discogs.com/releases/39151893",
+      "community": {
+        "want": 7,
+        "have": 5
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Picture Disc"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37592991,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love",
+      "master_id": 4253262,
+      "genre": [
+        "Pop"
+      ],
+      "style": [],
+      "country": "US",
+      "year": "2026",
+      "format": [
+        "CD",
+        "Album"
+      ],
+      "label": [
+        "Geffen Records",
+        "Olivia Rodrigo",
+        "Olivia Rodrigo",
+        "Geffen Records",
+        "UMG Commercial Services"
+      ],
+      "type": "release",
+      "barcode": [
+        "1 99957 73766 1",
+        "199957737661"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/37592991-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+      "catno": "199957737661",
+      "thumb": "https://i.discogs.com/Z9Z1de1QvYT5jIQXecq7pyrJXqc01XLURuu-2SZWqZY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTky/OTkxLTE3ODExMjI0/MDgtNjI2NS5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/3TSg2O2LPkrPeXjl4mWz0MJ368H8BY2yKul38Sie6NU/rs:fit/g:sm/q:90/h:524/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTky/OTkxLTE3ODExMjI0/MDgtNjI2NS5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/37592991",
+      "community": {
+        "want": 245,
+        "have": 629
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "CD",
+          "qty": "1",
+          "descriptions": [
+            "Album"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37695285,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love",
+      "master_id": 4253262,
+      "genre": [
+        "Rock",
+        "Pop"
+      ],
+      "style": [
+        "Pop Rock"
+      ],
+      "country": "Sweden",
+      "year": "2026",
+      "format": [
+        "CD",
+        "Album",
+        "Special Edition"
+      ],
+      "label": [
+        "Geffen Records",
+        "Olivia Rodrigo",
+        "Olivia Rodrigo",
+        "Geffen Records",
+        "Universal International Music B.V.",
+        "Optimal Media GmbH"
+      ],
+      "type": "release",
+      "barcode": [
+        "1 99957 95283 5",
+        "199957952835",
+        "1 99957 73764 7",
+        "199957737647",
+        "LC 07266",
+        "BIEM/SDRM"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/37695285-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+      "catno": "199957737647",
+      "thumb": "",
+      "cover_image": "https://st.discogs.com/fb652f3de4ded60f22b2a2a0cad569a245f5625d/images/spacer.gif",
+      "resource_url": "https://api.discogs.com/releases/37695285",
+      "community": {
+        "want": 44,
+        "have": 14
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "CD",
+          "qty": "1",
+          "descriptions": [
+            "Album",
+            "Special Edition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37684896,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love",
+      "master_id": 4253262,
+      "genre": [
+        "Pop"
+      ],
+      "style": [],
+      "country": "Worldwide",
+      "year": "2026",
+      "format": [
+        "File",
+        "FLAC",
+        "Album",
+        "Stereo"
+      ],
+      "label": [
+        "Olivia Rodrigo",
+        "Olivia Rodrigo",
+        "Olivia Rodrigo",
+        "Geffen Records"
+      ],
+      "type": "release",
+      "barcode": [],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/37684896-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+      "catno": "none",
+      "thumb": "https://i.discogs.com/TjPbHqxwIk-nMJv6t5k1O-IKM77WLATHjdY1Uoj_bn8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Njg0/ODk2LTE3ODIwNTUx/MjctNzIyMC5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/UWunyECKz8erAv0zC7tqI-AXssbJUBUb7UeCD4Sj7nQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Njg0/ODk2LTE3ODIwNTUx/MjctNzIyMC5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/37684896",
+      "community": {
+        "want": 34,
+        "have": 13
+      },
+      "format_quantity": 0,
+      "formats": [
+        {
+          "name": "File",
+          "qty": "13",
+          "text": "16-Bit/44.1 kHz",
+          "descriptions": [
+            "FLAC",
+            "Album",
+            "Stereo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37606683,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love",
+      "master_id": 4253262,
+      "genre": [
+        "Pop"
+      ],
+      "style": [],
+      "country": "Worldwide",
+      "year": "2026",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Limited Edition",
+        "Stereo"
+      ],
+      "label": [
+        "Geffen Records",
+        "Olivia Rodrigo",
+        "Olivia Rodrigo",
+        "Geffen Records",
+        "UMG Commercial Services",
+        "Apple Music"
+      ],
+      "type": "release",
+      "barcode": [
+        "199957575744"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/37606683-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+      "catno": "00199957575744",
+      "thumb": "https://i.discogs.com/iEhDdBldZtyspcl2Pg35pA724kSn-iyD_8g3BYZzvso/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjA2/NjgzLTE3ODUyNDc2/NzgtNTI5OC5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/hY9dcJoqKurIJm5G6bbJBm594JqgQZ5AMy-ho6jg1i0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjA2/NjgzLTE3ODUyNDc2/NzgtNTI5OC5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/37606683",
+      "community": {
+        "want": 1300,
+        "have": 5515
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "Pink Marble [Feminine Intuition], Lenticular Cover",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Limited Edition",
+            "Stereo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37794561,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love",
+      "master_id": 4253262,
+      "genre": [
+        "Rock",
+        "Pop"
+      ],
+      "style": [
+        "Pop Rock",
+        "Indie Pop",
+        "Jangle Pop",
+        "Alternative Rock",
+        "New Wave"
+      ],
+      "country": "Germany",
+      "year": "2026",
+      "format": [
+        "CD",
+        "Album",
+        "Limited Edition"
+      ],
+      "label": [
+        "Geffen Records",
+        "Olivia Rodrigo",
+        "Olivia Rodrigo",
+        "Geffen Records",
+        "Universal International Music B.V.",
+        "Optimal Media GmbH",
+        "Sterling Sound",
+        "Geffen Records"
+      ],
+      "type": "release",
+      "barcode": [
+        "199957952781",
+        "1 99957 95278 1",
+        "LC 07266",
+        "BIEM/SDRM",
+        "[Universal logo] 5773767 [Universal logo] AQ59948-01 manufactured by optimal media GmbH",
+        "IFPI L578",
+        "IFPI 9761"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/37794561-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+      "catno": "199957737647",
+      "thumb": "https://i.discogs.com/BHEHL3PA3IDv6OK10U1LDGRr8jGcEZH34cMbY38gVKQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Nzk0/NTYxLTE3ODMxODgz/MzgtOTg1OS5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/fs2MbyciC3RuT4tfC3NWVKp8S1RXnuuqdWZfDmkqUUw/rs:fit/g:sm/q:90/h:537/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Nzk0/NTYxLTE3ODMxODgz/MzgtOTg1OS5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/37794561",
+      "community": {
+        "want": 45,
+        "have": 74
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "CD",
+          "qty": "1",
+          "descriptions": [
+            "Album",
+            "Limited Edition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37598874,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love",
+      "master_id": 4253262,
+      "genre": [
+        "Pop"
+      ],
+      "style": [],
+      "country": "Worldwide",
+      "year": "2026",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Limited Edition"
+      ],
+      "label": [
+        "Geffen Records",
+        "Geffen Records",
+        "Olivia Rodrigo",
+        "Olivia Rodrigo",
+        "Geffen Records",
+        "Universal International Music B.V.",
+        "GZ Media"
+      ],
+      "type": "release",
+      "barcode": [
+        "1 99957 61190 9",
+        "199957611909",
+        "1 99957 61133 6",
+        "199957611336",
+        "LC 07266",
+        "BIEM/SDRM",
+        "00199957611336-A",
+        "00199957611336-B",
+        "00199957611336-A 316504E1/AM 02556049 2554361",
+        "00199957611336-B 316504E2/BD 02556001 2554292"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/37598874-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+      "catno": "00199957611909",
+      "thumb": "https://i.discogs.com/m3OXDTNo1s7TrcpCGT_VN_sikyUTrZDT1MZqOFX7fsI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTk4/ODc0LTE3ODEyNjA3/ODgtODQ4OS5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/wClYnqHft54xtSl5ab8kTNW55CpQkDlRdUpwO3VHoXY/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTk4/ODc0LTE3ODEyNjA3/ODgtODQ4OS5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/37598874",
+      "community": {
+        "want": 382,
+        "have": 3067
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "White [Hope Like Snow]",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Limited Edition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37605462,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love",
+      "master_id": 4253262,
+      "genre": [
+        "Pop"
+      ],
+      "style": [],
+      "country": "Europe",
+      "year": "2026",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Numbered"
+      ],
+      "label": [
+        "Geffen Records",
+        "Olivia Rodrigo",
+        "Olivia Rodrigo",
+        "Geffen Records",
+        "Universal International Music B.V.",
+        "HMV",
+        "Cotton On",
+        "Dussmann das KulturKaufhaus Berlin",
+        "FNAC"
+      ],
+      "type": "release",
+      "barcode": [
+        "1 99957 61197 8",
+        "199957611978",
+        "BIEM/SDRM"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/37605462-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+      "catno": "00199957611978",
+      "thumb": "https://i.discogs.com/buV14wUhuvD-NhbKC8t3VShP0oKJNfp7jOA5n79hiSo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjA1/NDYyLTE3ODEyNTM4/ODItMjk1Ni5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/Ox27IX4NZc3gCVhcFRFsUQG9GaUtfYMCQ8guIqIkewM/rs:fit/g:sm/q:90/h:615/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjA1/NDYyLTE3ODEyNTM4/ODItMjk1Ni5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/37605462",
+      "community": {
+        "want": 257,
+        "have": 1175
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "Blue [Never Looked So Blue], Alternative Artwork",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Numbered"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37619340,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love",
+      "master_id": 4253262,
+      "genre": [
+        "Pop"
+      ],
+      "style": [],
+      "country": "US",
+      "year": "2026",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Picture Disc"
+      ],
+      "label": [
+        "Geffen Records",
+        "Olivia Rodrigo",
+        "Olivia Rodrigo",
+        "Geffen Records",
+        "Universal International Music B.V.",
+        "UMG Commercial Services"
+      ],
+      "type": "release",
+      "barcode": [
+        "199957611886",
+        "00199957611886-B"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/37619340-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+      "catno": "00199957611886",
+      "thumb": "https://i.discogs.com/EqXWasQOKSXc9mvxq_IXtM8ba52t2sKr5njadxHm340/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjE5/MzQwLTE3ODEzNzEy/MDEtMTUwMS5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/B-jnYVdG0WCyztJwluiEr3vhJYuBMCpYGOTBPce0ePA/rs:fit/g:sm/q:90/h:575/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjE5/MzQwLTE3ODEzNzEy/MDEtMTUwMS5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/37619340",
+      "community": {
+        "want": 271,
+        "have": 1010
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Picture Disc"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37606098,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love",
+      "master_id": 4253262,
+      "genre": [
+        "Pop"
+      ],
+      "style": [],
+      "country": "US",
+      "year": "2026",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Limited Edition",
+        "Numbered"
+      ],
+      "label": [
+        "Target",
+        "Geffen Records"
+      ],
+      "type": "release",
+      "barcode": [
+        "1 99957 61140 4",
+        "199957611404"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/37606098-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+      "catno": "",
+      "thumb": "https://i.discogs.com/vLU_ZnPlxSkmWK_f8HH1zlsToqUo50L3u40lBDUUFrE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjA2/MDk4LTE3ODEzOTQw/NjctOTU2NC5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/hLAxmrrnCw-2kc-b70UPhjQHqD5VYU7yGR8wNHpEr1Q/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjA2/MDk4LTE3ODEzOTQw/NjctOTU2NC5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/37606098",
+      "community": {
+        "want": 256,
+        "have": 739
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "Blue [Never Looked So Blue], Alternative Artwork",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Limited Edition",
+            "Numbered"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37652952,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love ",
+      "master_id": 4253262,
+      "genre": [
+        "Pop"
+      ],
+      "style": [],
+      "country": "US",
+      "year": "2026",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Stereo"
+      ],
+      "label": [
+        "Geffen Records",
+        "UMG Commercial Services",
+        "Olivia Rodrigo",
+        "Olivia Rodrigo",
+        "Geffen Records",
+        "GZ Media",
+        "Spotify"
+      ],
+      "type": "release",
+      "barcode": [
+        "1 99957 61141 1",
+        "199957611411",
+        "1 99957 61133 6",
+        "199957611336",
+        "00199957611336-A",
+        "00199957611336-B",
+        "00199957611336-A 316504E1/BI 02560258 2557814",
+        "00199957611336-B 316504E2/AS 02553734 2551178"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/37652952-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love-",
+      "catno": "00199957611336",
+      "thumb": "https://i.discogs.com/5z6Er0FossFu3DCwN64B3FnMig2M2GD1XT_rR6THEsw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjUy/OTUyLTE3ODE3MTc5/ODctOTIyMy5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/0WWZnLHjWgmzImTg7rmXMyCrIkwMCvfaPAGk7vXUvFg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjUy/OTUyLTE3ODE3MTc5/ODctOTIyMy5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/37652952",
+      "community": {
+        "want": 300,
+        "have": 1298
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "Pink & Blue Starburst [Melt With You]",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Stereo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37674057,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love",
+      "master_id": 4253262,
+      "genre": [
+        "Rock",
+        "Pop"
+      ],
+      "style": [
+        "Pop Rock"
+      ],
+      "country": "Italy",
+      "year": "2026",
+      "format": [
+        "CD",
+        "Album",
+        "Special Edition"
+      ],
+      "label": [
+        "Geffen Records",
+        "Olivia Rodrigo",
+        "Olivia Rodrigo",
+        "Geffen Records",
+        "Universal International Music B.V.",
+        "Optimal Media GmbH"
+      ],
+      "type": "release",
+      "barcode": [
+        "1 99957 95282 8",
+        "199957952828",
+        "1 99957 73764 7",
+        "199957737647",
+        "LC 07266",
+        "BIEM/SDRM"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/37674057-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+      "catno": "199957737647",
+      "thumb": "https://i.discogs.com/CBzR9habssN_sX6VrxW3qoXMzFL0kf1CNNgQlnksls4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Njc0/MDU3LTE3ODE5Mzgz/NzctNjMzNi5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/Hg8902pCLyhqP-lmcMqrNA8tvBIDNoXyZ6xXPOJ4lbA/rs:fit/g:sm/q:90/h:519/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Njc0/MDU3LTE3ODE5Mzgz/NzctNjMzNi5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/37674057",
+      "community": {
+        "want": 51,
+        "have": 45
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "CD",
+          "qty": "1",
+          "descriptions": [
+            "Album",
+            "Special Edition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 38026140,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love",
+      "master_id": 4253262,
+      "genre": [
+        "Rock",
+        "Pop"
+      ],
+      "style": [
+        "Soft Rock",
+        "Pop Rock",
+        "Indie Pop"
+      ],
+      "country": "Russia",
+      "year": "2026",
+      "format": [
+        "CD",
+        "Album",
+        "Unofficial Release",
+        "Stereo"
+      ],
+      "label": [
+        "Geffen Records",
+        "Geffen Records",
+        "UMG Commercial Services",
+        "Olivia Rodrigo",
+        "Olivia Rodrigo",
+        "Geffen Records",
+        "Sterling Sound"
+      ],
+      "type": "release",
+      "barcode": [
+        "1 99957 73768 5",
+        "199957737685",
+        "(1320662) 00199957737678 06 0001",
+        "IFPI LV77",
+        "none"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/38026140-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+      "catno": "199957737685",
+      "thumb": "https://i.discogs.com/rZqZ6lj8jCSHRde5hYhO9WfqL4vDhpExTr-CaefCNxs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDI2/MTQwLTE3ODU1MDI5/ODQtNTcyMi5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/8tyUlkB6z1FI7Cw2saECOMXoHA6g935oAnpL_eGrBlc/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDI2/MTQwLTE3ODU1MDI5/ODQtNTcyMi5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/38026140",
+      "community": {
+        "want": 25,
+        "have": 27
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "CD",
+          "qty": "1",
+          "descriptions": [
+            "Album",
+            "Unofficial Release",
+            "Stereo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 39233259,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love",
+      "master_id": 4253262,
+      "genre": [
+        "Rock",
+        "Pop"
+      ],
+      "style": [
+        "Soft Rock",
+        "Pop Rock",
+        "Indie Pop"
+      ],
+      "country": "Europe",
+      "year": "2026",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Limited Edition",
+        "Reissue",
+        "Repress"
+      ],
+      "label": [
+        "Geffen Records",
+        "Olivia Rodrigo",
+        "Olivia Rodrigo",
+        "Geffen Records",
+        "Universal International Music B.V.",
+        "MPO",
+        "HMV"
+      ],
+      "type": "release",
+      "barcode": [
+        "1 99957 61189 3",
+        "199957611893",
+        "LC 07266",
+        "BIEM/SRDM",
+        "0199957611336 A2 [MPO logo]\u00ae 26 411063 -LvC-",
+        "0199957611336 B [MPO logo]\u00ae 26 410604 -LvC-"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/39233259-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+      "catno": "00199957611893",
+      "thumb": "https://i.discogs.com/SKyVEW0hLBpoOoIXjlrujk7dr4WvL6C0m3azj9bPdqU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MjMz/MjU5LTE3OTY0MTQ5/NzctOTMyMC5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/61dVZaFUgV73wDpX2nfLQcs_snzc2uPTo1aV8Z4z5t4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MjMz/MjU5LTE3OTY0MTQ5/NzctOTMyMC5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/39233259",
+      "community": {
+        "want": 2,
+        "have": 5
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "Baby Pink [Pretty Sad Pink], Alternative Artwork, Poster, MPO",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Limited Edition",
+            "Reissue",
+            "Repress"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37604568,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love",
+      "master_id": 4253262,
+      "genre": [
+        "Rock",
+        "Pop"
+      ],
+      "style": [
+        "Soft Rock",
+        "Pop Rock",
+        "Indie Pop"
+      ],
+      "country": "Europe",
+      "year": "2026",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Limited Edition"
+      ],
+      "label": [
+        "Geffen Records",
+        "Olivia Rodrigo",
+        "Olivia Rodrigo",
+        "Geffen Records",
+        "Universal International Music B.V.",
+        "GZ Media",
+        "FNAC",
+        "JB Hi-Fi",
+        "HMV",
+        "Sunrise Records",
+        "Media Markt",
+        "Media Markt (Austria)",
+        "Platomania.nl",
+        "Feltrinelli"
+      ],
+      "type": "release",
+      "barcode": [
+        "1 99957 61189 3",
+        "199957611893",
+        "LC 07266",
+        "BIEM/SDRM",
+        "00199957611893-A",
+        "00199957611893-B",
+        "316504E1/S 02548682 00199957611336-A",
+        "316504E2/0 02544959 00199957611336-B",
+        "316504E1/T 02547326 2545083 00199957611336-A",
+        "316504E2/Z 02548058 00199957611336-B",
+        "316504E1/AB 02550171 2546820 00199957611336-A",
+        "316504E2/AC 02547841 00199957611336-B"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/37604568-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+      "catno": "00199957611893",
+      "thumb": "https://i.discogs.com/ke_KTFLIDVHnZX5qnNLRyh6MiLnQ2uoVZD8wxY32WqA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjA0/NTY4LTE3ODE2MTU2/NTAtOTEzMy5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/mPvxEjZiM5q3GwgMkJm838-Hc1VNWQi7kAFjPMamv_k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjA0/NTY4LTE3ODE2MTU2/NTAtOTEzMy5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/37604568",
+      "community": {
+        "want": 527,
+        "have": 4643
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "Baby Pink [Pretty Sad Pink], Alternative Artwork, Poster",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Limited Edition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37629882,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love",
+      "master_id": 4253262,
+      "genre": [
+        "Pop"
+      ],
+      "style": [],
+      "country": "USA & Canada",
+      "year": "2026",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album"
+      ],
+      "label": [
+        "Geffen Records",
+        "Olivia Rodrigo",
+        "Olivia Rodrigo",
+        "Geffen Records",
+        "UMG Commercial Services",
+        "Universal International Music B.V.",
+        "GZ Media"
+      ],
+      "type": "release",
+      "barcode": [
+        "1 99957 61135 0",
+        "199957611350",
+        "LC 07266",
+        "BIEM/SDRM",
+        "00199957611336-A",
+        "00199957611336-B",
+        "00199957611336-A 316504E1/BR 02564216 2563168",
+        "00199957611336-B 316504E2/CC 02565222 2563658"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/37629882-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+      "catno": "00199957611336",
+      "thumb": "https://i.discogs.com/csJmVTpYXTP511Q162DBcziMntaUhY3e05yiAB383Gc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjI5/ODgyLTE3ODE1NTU1/OTAtMzg2NS5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/znZ-8Vc_BTZKZStbt-H_kEQfFEyn0DSNeQ7ZrpCPIfc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjI5/ODgyLTE3ODE1NTU1/OTAtMzg2NS5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/37629882",
+      "community": {
+        "want": 201,
+        "have": 4177
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "180 Gram, Signed Insert",
+          "descriptions": [
+            "LP",
+            "Album"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37609509,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love",
+      "master_id": 4253262,
+      "genre": [
+        "Rock",
+        "Pop"
+      ],
+      "style": [
+        "Soft Rock",
+        "Pop Rock",
+        "Indie Pop"
+      ],
+      "country": "Europe",
+      "year": "2026",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album"
+      ],
+      "label": [
+        "Geffen Records",
+        "Olivia Rodrigo",
+        "Olivia Rodrigo",
+        "Geffen Records",
+        "Universal International Music B.V.",
+        "GZ Media"
+      ],
+      "type": "release",
+      "barcode": [
+        "1 99957 61136 7",
+        "199957611367",
+        "LC 07266",
+        "BIEM/SDRM",
+        "00199957611336-A",
+        "00199957611336-B",
+        "316504E1/AD 02549959 2547692 00199957611336-A",
+        "316504E2/AL 02551190 2550230 00199957611336-B"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/37609509-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+      "catno": "00199957611336",
+      "thumb": "https://i.discogs.com/1k3-qWSvzfTUdUcvVz1d12ZlRKVO2cQO4gYi9VRPafk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjA5/NTA5LTE3ODE4MDIw/ODctODExMi5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/Hc3YRkYWhuhIn1ryBeZyK2EJjXzO28CR1cXedIWn9Bg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjA5/NTA5LTE3ODE4MDIw/ODctODExMi5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/37609509",
+      "community": {
+        "want": 284,
+        "have": 4005
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "Hot Pink [Sticky Sweet]",
+          "descriptions": [
+            "LP",
+            "Album"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37605921,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love",
+      "master_id": 4253262,
+      "genre": [
+        "Rock",
+        "Pop"
+      ],
+      "style": [
+        "Pop Rock",
+        "Indie Pop",
+        "Jangle Pop",
+        "Alternative Rock",
+        "New Wave"
+      ],
+      "country": "Worldwide",
+      "year": "2026",
+      "format": [
+        "CD",
+        "Album"
+      ],
+      "label": [
+        "Geffen Records",
+        "Olivia Rodrigo",
+        "Olivia Rodrigo",
+        "Geffen Records",
+        "Universal International Music B.V.",
+        "Optimal Media GmbH",
+        "Sterling Sound",
+        "Geffen Records"
+      ],
+      "type": "release",
+      "barcode": [
+        "199957737678",
+        "1 99957 73767 8",
+        "LC 07266",
+        "BIEM/SDRM",
+        "[Universal logo] 5773767 [Universal logo] AQ59948-01 manufactured by optimal media GmbH",
+        "IFPI L578",
+        "IFPI 9753",
+        "[Universal logo] 5773767 [Universal logo] AQ59948-01 manufactured by optimal media GmbH",
+        "IFPI L578",
+        "IFPI 9717",
+        "[Universal logo] 5773767 [Universal logo] AQ59948-01 manufactured by optimal media GmbH",
+        "IFPI L578",
+        "IFPI 9712",
+        "[Universal logo] 5773767 [Universal logo] AQ59948-01 manufactured by optimal media GmbH",
+        "IFPI L578",
+        "IFPI 9757"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/37605921-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+      "catno": "199957737678",
+      "thumb": "https://i.discogs.com/1gGFFkttDeNvg0HtXl6H_-mpk_DzJ6fymvz1uOCchFc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjA1/OTIxLTE3ODIwMTMy/MTQtMjIyMy5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/0nDTT_K4vqcfaNNpLAnT8wSZYnUOdDu9WAmkouS37_0/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjA1/OTIxLTE3ODIwMTMy/MTQtMjIyMy5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/37605921",
+      "community": {
+        "want": 172,
+        "have": 995
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "CD",
+          "qty": "1",
+          "descriptions": [
+            "Album"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37604235,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love",
+      "master_id": 4253262,
+      "genre": [
+        "Pop"
+      ],
+      "style": [],
+      "country": "Worldwide",
+      "year": "2026",
+      "format": [
+        "File",
+        "AAC",
+        "File",
+        "MPEG-4 Video",
+        "All Media",
+        "Album",
+        "Stereo"
+      ],
+      "label": [
+        "Geffen Records",
+        "Olivia Rodrigo",
+        "Geffen Records"
+      ],
+      "type": "release",
+      "barcode": [
+        "1889992111"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/37604235-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+      "catno": "none",
+      "thumb": "https://i.discogs.com/xa0jpGuHbghz9VG-Xkd0OjKU5KqoIUZPE7Oe9BP0RhY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjA0/MjM1LTE3ODEyNDE5/MzYtOTUzOC5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/Uwy_TH8mSQrpZnwREifGnI0-FHKqZMVQP3UzVLyo54o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjA0/MjM1LTE3ODEyNDE5/MzYtOTUzOC5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/37604235",
+      "community": {
+        "want": 48,
+        "have": 30
+      },
+      "format_quantity": 0,
+      "formats": [
+        {
+          "name": "File",
+          "qty": "13",
+          "text": "256 kbps",
+          "descriptions": [
+            "AAC"
+          ]
+        },
+        {
+          "name": "File",
+          "qty": "1",
+          "descriptions": [
+            "MPEG-4 Video"
+          ]
+        },
+        {
+          "name": "All Media",
+          "qty": "1",
+          "descriptions": [
+            "Album",
+            "Stereo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37612572,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love",
+      "master_id": 4253262,
+      "genre": [
+        "Rock",
+        "Pop"
+      ],
+      "style": [
+        "Pop Rock"
+      ],
+      "country": "US",
+      "year": "2026",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album"
+      ],
+      "label": [
+        "Geffen Records",
+        "Olivia Rodrigo",
+        "Olivia Rodrigo",
+        "Geffen Records",
+        "UMG Commercial Services",
+        "GZ Media",
+        "Target"
+      ],
+      "type": "release",
+      "barcode": [
+        "1 99957 61137 4",
+        "199957611374",
+        "00199957611374-A",
+        "00199957611374-B",
+        "00199957611374-A 316504E1/P 02544812 2542040",
+        "00199957611374-B 316504E2/K 02543619 2541724"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/37612572-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+      "catno": "00199957611374",
+      "thumb": "https://i.discogs.com/HPws5pwL92wlvgU2aMSTpM3cjg9YUfTYwNchX6sKfnw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjEy/NTcyLTE3OTAwMTkw/MjYtMzUxMi5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/creFcXwIQQpI-Y16mpBMWk82yumBq_2Rh_MGRDowit0/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjEy/NTcyLTE3OTAwMTkw/MjYtMzUxMi5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/37612572",
+      "community": {
+        "want": 277,
+        "have": 3138
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "Pink [Pretty Sad], Alternate Cover",
+          "descriptions": [
+            "LP",
+            "Album"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37628700,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love",
+      "master_id": 4253262,
+      "genre": [
+        "Pop"
+      ],
+      "style": [],
+      "country": "US",
+      "year": "2026",
+      "format": [
+        "CD",
+        "Album"
+      ],
+      "label": [
+        "Geffen Records",
+        "Geffen Records",
+        "Olivia Rodrigo",
+        "Olivia Rodrigo",
+        "Geffen Records",
+        "UMG Commercial Services",
+        "Conectiv, Guadalajara, Mexico",
+        "Conectiv, Guadalajara, Mexico"
+      ],
+      "type": "release",
+      "barcode": [
+        "199957737654",
+        "(1320662) 00199957737678 05 0001",
+        "IFPI LV77",
+        "IFPI KKTN"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/37628700-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+      "catno": "199957737654",
+      "thumb": "https://i.discogs.com/SBK2fF-UmpDFGjVfX16bBs1-MPQGjhrAJyY1CGsulPA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjI4/NzAwLTE3ODE2NDUy/MDAtODM2Mi5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/y3uwuMuRF80id7VN3plgzLu9Fu9KTlU-7m3Nv_gQwm8/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjI4/NzAwLTE3ODE2NDUy/MDAtODM2Mi5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/37628700",
+      "community": {
+        "want": 144,
+        "have": 1724
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "CD",
+          "qty": "1",
+          "text": "Signed Insert",
+          "descriptions": [
+            "Album"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37606980,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love ",
+      "master_id": 4253262,
+      "genre": [
+        "Pop"
+      ],
+      "style": [],
+      "country": "Europe",
+      "year": "2026",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album",
+        "Stereo"
+      ],
+      "label": [
+        "Geffen Records",
+        "Olivia Rodrigo",
+        "Olivia Rodrigo",
+        "Geffen Records",
+        "Universal International Music B.V.",
+        "GZ Media",
+        "Spotify"
+      ],
+      "type": "release",
+      "barcode": [
+        "199957611411",
+        "LC 07266",
+        "BIEM / SDRM",
+        "316504E1/BD 02558683 2557680 00199957611336-A",
+        "316504E2/BA 02553674  00199957611336-B"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/37606980-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love-",
+      "catno": "00199957611336",
+      "thumb": "https://i.discogs.com/kZERRD9I2nogGEILfcoPRp5seP7thy7QjQMHZIKQLjw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjA2/OTgwLTE3ODUyNDk3/NTgtNjk4Ni5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/c3BbPcdysqWGDD0AF_syJxHvsj5696YoAurD6KW3ykM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjA2/OTgwLTE3ODUyNDk3/NTgtNjk4Ni5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/37606980",
+      "community": {
+        "want": 455,
+        "have": 1365
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "Pink & Blue Starburst [Melt With You]",
+          "descriptions": [
+            "LP",
+            "Album",
+            "Stereo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37699437,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love",
+      "master_id": 4253262,
+      "genre": [
+        "Pop"
+      ],
+      "style": [],
+      "country": "UK & Europe",
+      "year": "2026",
+      "format": [
+        "Cassette",
+        "Album",
+        "Limited Edition"
+      ],
+      "label": [
+        "Geffen Records",
+        "Olivia Rodrigo",
+        "Olivia Rodrigo",
+        "Geffen Records"
+      ],
+      "type": "release",
+      "barcode": [
+        "1 99957 81712 7",
+        "199957817127",
+        "LC 07266",
+        "BIEM/SDRM"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/37699437-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+      "catno": "00199957817127",
+      "thumb": "https://i.discogs.com/L472wpgMDTZui8rEtk2hmaVZoiM-N1SnOusWX_hz1Gg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Njk5/NDM3LTE3ODIzMDgw/NTEtOTk3NC5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/rXrw0OlEnUc0jVx-Toe9S5K2kcZsdUxM24CJhHxhF2s/rs:fit/g:sm/q:90/h:930/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Njk5/NDM3LTE3ODIzMDgw/NTEtOTk3NC5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/37699437",
+      "community": {
+        "want": 48,
+        "have": 62
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Cassette",
+          "qty": "1",
+          "text": "Hot Pink [Sticky Sweet]",
+          "descriptions": [
+            "Album",
+            "Limited Edition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37608021,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love",
+      "master_id": 4253262,
+      "genre": [
+        "Pop"
+      ],
+      "style": [
+        "Alt-Pop"
+      ],
+      "country": "Europe",
+      "year": "2026",
+      "format": [
+        "CD",
+        "Album"
+      ],
+      "label": [
+        "Geffen Records",
+        "Olivia Rodrigo",
+        "Olivia Rodrigo",
+        "Geffen Records",
+        "Universal International Music B.V.",
+        "Sterling Sound"
+      ],
+      "type": "release",
+      "barcode": [
+        "199957655989",
+        "1 99957 65598 9",
+        "BIEM/SDRM",
+        "LC 07266"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/37608021-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+      "catno": "199957655989",
+      "thumb": "https://i.discogs.com/RjMqrU5Lq60ox7_PxjXEyf2y7OapOw77b_gDaUslzTA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjA4/MDIxLTE3ODEyNzIz/OTItMTg5My5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/hcNrFx1dNASNJt3I0ITLue51OxQ91xCCsV0kOGwiwAo/rs:fit/g:sm/q:90/h:532/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjA4/MDIxLTE3ODEyNzIz/OTItMTg5My5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/37608021",
+      "community": {
+        "want": 105,
+        "have": 479
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "CD",
+          "qty": "1",
+          "text": "Alt Cover",
+          "descriptions": [
+            "Album"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37603545,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love",
+      "master_id": 4253262,
+      "genre": [
+        "Pop"
+      ],
+      "style": [
+        "Alt-Pop"
+      ],
+      "country": "Australasia",
+      "year": "2026",
+      "format": [
+        "CD",
+        "Album"
+      ],
+      "label": [
+        "Geffen Records",
+        "Olivia Rodrigo",
+        "Olivia Rodrigo",
+        "Geffen Records",
+        "Universal Music Australia",
+        "JB Hi-Fi",
+        "Conectiv, Guadalajara, Mexico",
+        "Conectiv, Guadalajara, Mexico"
+      ],
+      "type": "release",
+      "barcode": [
+        "0199957655989",
+        "(1320662) 00199957737678 01 0001",
+        "IFPI LV77",
+        "IFPI KK3F"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/37603545-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+      "catno": "199957655989",
+      "thumb": "https://i.discogs.com/iYdgInbF-U61Sbd-Ea8HdRbANNNPxOZTTbDBxhToK6k/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjAz/NTQ1LTE3ODEyMzAy/ODAtNjE1OS5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/XuGA1u58dffjssqGkUktls1a-3cMLdi27XjCWN2p1RM/rs:fit/g:sm/q:90/h:523/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjAz/NTQ1LTE3ODEyMzAy/ODAtNjE1OS5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/37603545",
+      "community": {
+        "want": 85,
+        "have": 231
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "CD",
+          "qty": "1",
+          "text": "Alt Cover",
+          "descriptions": [
+            "Album"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37608750,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love",
+      "master_id": 4253262,
+      "genre": [
+        "Rock",
+        "Pop"
+      ],
+      "style": [
+        "Pop Rock"
+      ],
+      "country": "UK",
+      "year": "2026",
+      "format": [
+        "CD",
+        "Album",
+        "Special Edition"
+      ],
+      "label": [
+        "Geffen Records",
+        "Olivia Rodrigo",
+        "Olivia Rodrigo",
+        "Geffen Records",
+        "Universal International Music B.V.",
+        "Optimal Media GmbH"
+      ],
+      "type": "release",
+      "barcode": [
+        "199957952842",
+        "1 99957 95284 2",
+        "LC 07266",
+        "BIEM/SDRM",
+        "[Universal logo] 5773767 [Universal logo] AQ59948-01 manufactured by optimal media GmbH",
+        "IFPI L578",
+        "IFPI 9761"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/37608750-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+      "catno": "199957737647",
+      "thumb": "https://i.discogs.com/LdP4p4Bn9OcZEYdTtKNJ-WnU5WC1oB7OM03qp-wLbUU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjA4/NzUwLTE3ODEyNzY3/MzItMzQyMS5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/80N9029cKrDxR_hHi3wd_-jm9jI4jBCiL1RYXYIKEc8/rs:fit/g:sm/q:90/h:539/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjA4/NzUwLTE3ODEyNzY3/MzItMzQyMS5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/37608750",
+      "community": {
+        "want": 76,
+        "have": 187
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "CD",
+          "qty": "1",
+          "descriptions": [
+            "Album",
+            "Special Edition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37644897,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love",
+      "master_id": 4253262,
+      "genre": [
+        "Pop"
+      ],
+      "style": [],
+      "country": "US",
+      "year": "2026",
+      "format": [
+        "Cassette",
+        "Album",
+        "Limited Edition"
+      ],
+      "label": [
+        "Geffen Records",
+        "Urban Outfitters"
+      ],
+      "type": "release",
+      "barcode": [
+        "199957737623",
+        "1 99957 73762 3"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/37644897-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+      "catno": "00199957737623",
+      "thumb": "https://i.discogs.com/I6xZH-m2VlI4bk9UIBdHFCSMGuTzkYCxkR4-Ycv-r_U/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjQ0/ODk3LTE3ODE5OTE3/OTgtNzkyOS5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/VTECHcOj-ST43trAi0CPkpEZo-KazeuspM5WlZCqDEE/rs:fit/g:sm/q:90/h:799/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjQ0/ODk3LTE3ODE5OTE3/OTgtNzkyOS5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/37644897",
+      "community": {
+        "want": 73,
+        "have": 62
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Cassette",
+          "qty": "1",
+          "text": "Hot Pink",
+          "descriptions": [
+            "Album",
+            "Limited Edition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 38253957,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love",
+      "master_id": 4253262,
+      "genre": [
+        "Rock",
+        "Pop"
+      ],
+      "style": [
+        "Indie Pop",
+        "Indie Rock",
+        "Pop Rock",
+        "New Wave"
+      ],
+      "country": "Europe",
+      "year": "2026",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Album"
+      ],
+      "label": [
+        "Geffen Records",
+        "Universal International Music B.V.",
+        "Geffen Records",
+        "Olivia Rodrigo",
+        "Olivia Rodrigo",
+        "MPO"
+      ],
+      "type": "release",
+      "barcode": [
+        "1 99957 61133 6",
+        "199957611336",
+        "LC 07266",
+        "BIEM/SDRM",
+        "00199957611336 A2 -LvC-",
+        "00199957611336 B [MPO logo]\u00ae 26 410794 -LvC-"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/38253957-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+      "catno": "00199957611336",
+      "thumb": "https://i.discogs.com/IFhgcEB9WQDchxW23NWkZgZ-mwKTa1-tuP64jhYwNr0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MjUz/OTU3LTE3ODkyMjg4/MzktODU5Ny5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/5U4GwJUoUhUQJOd1ctRNwDiojWvBAlMgqU6-HKFmj_Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MjUz/OTU3LTE3ODkyMjg4/MzktODU5Ny5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/38253957",
+      "community": {
+        "want": 42,
+        "have": 873
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "text": "Spark In The Dark, MPO",
+          "descriptions": [
+            "LP",
+            "Album"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37608978,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love",
+      "master_id": 4253262,
+      "genre": [
+        "Pop"
+      ],
+      "style": [],
+      "country": "Europe",
+      "year": "2026",
+      "format": [
+        "Cassette",
+        "Album"
+      ],
+      "label": [
+        "Geffen Records",
+        "Olivia Rodrigo",
+        "Olivia Rodrigo",
+        "Geffen Records",
+        "Universal International Music B.V."
+      ],
+      "type": "release",
+      "barcode": [
+        "1 99957 66162 1",
+        "LC 07266",
+        "BIEM/SDRM"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/37608978-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+      "catno": "00199957661621",
+      "thumb": "https://i.discogs.com/QIPM8DrA_hzqqdv1bx5UukE_i-78dl94oHJ79FWgSO8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjA4/OTc4LTE3ODE1MTYw/MDUtOTQ3MC5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/V6u-psp4qvo9rY95RKESMLw-0Px6GRqnozwrS_wyK3g/rs:fit/g:sm/q:90/h:997/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjA4/OTc4LTE3ODE1MTYw/MDUtOTQ3MC5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/37608978",
+      "community": {
+        "want": 83,
+        "have": 466
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Cassette",
+          "qty": "1",
+          "text": "Pink [Pretty Sad]",
+          "descriptions": [
+            "Album"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37637640,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love",
+      "master_id": 4253262,
+      "genre": [
+        "Pop"
+      ],
+      "style": [],
+      "country": "US",
+      "year": "2026",
+      "format": [
+        "File",
+        "MP3",
+        "File",
+        "MP3",
+        "All Media",
+        "Album"
+      ],
+      "label": [
+        "Geffen Records"
+      ],
+      "type": "release",
+      "barcode": [],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/37637640-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+      "catno": "none",
+      "thumb": "https://i.discogs.com/whqA-0HJhaMjFa81EMOCx8gdQkuQxgNg0MMZUVoksr0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjM3/NjQwLTE3ODE1NTUw/NTQtNTgzOS5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/tBPwi-6GE8pUoDrnYe4K_E7H3pmIzHuL36r9kRv3aDs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjM3/NjQwLTE3ODE1NTUw/NTQtNTgzOS5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/37637640",
+      "community": {
+        "want": 34,
+        "have": 22
+      },
+      "format_quantity": 0,
+      "formats": [
+        {
+          "name": "File",
+          "qty": "13",
+          "text": "320 kbps",
+          "descriptions": [
+            "MP3"
+          ]
+        },
+        {
+          "name": "File",
+          "qty": "1",
+          "text": "192 kbps",
+          "descriptions": [
+            "MP3"
+          ]
+        },
+        {
+          "name": "All Media",
+          "qty": "1",
+          "descriptions": [
+            "Album"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37618422,
+      "title": "Olivia Rodrigo - You Seem Pretty Sad For A Girl So In Love",
+      "master_id": 4253262,
+      "genre": [
+        "Pop"
+      ],
+      "style": [
+        "Indie Pop"
+      ],
+      "country": "USA & Europe",
+      "year": "2026",
+      "format": [
+        "File",
+        "WAV",
+        "Album"
+      ],
+      "label": [
+        "Geffen Records",
+        "Interscope Capitol Labels Group",
+        "Olivia Rodrigo",
+        "Olivia Rodrigo",
+        "Geffen Records"
+      ],
+      "type": "release",
+      "barcode": [],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/37618422-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+      "catno": "none",
+      "thumb": "https://i.discogs.com/LN06a7bXyQjOBa1OiuuS-4CdzDj5_E3u6LdZ3jHhoZM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjE4/NDIyLTE3ODEzNjQ2/MTAtMTIzNS5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/gVwfMNRD2VyOSHndXqaSw1Ue8ppU7Ro3_7QS94ULbUs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjE4/NDIyLTE3ODEzNjQ2/MTAtMTIzNS5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/37618422",
+      "community": {
+        "want": 38,
+        "have": 12
+      },
+      "format_quantity": 0,
+      "formats": [
+        {
+          "name": "File",
+          "qty": "13",
+          "text": "24-Bit/48-kHz",
+          "descriptions": [
+            "WAV",
+            "Album"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37636335,
+      "title": "Olivia Rodrigo = \u30aa\u30ea\u30f4\u30a3\u30a2\u30fb\u30ed\u30c9\u30ea\u30b4* - You Seem Pretty Sad For A Girl So In Love = \u604b\u306b\u843d\u3061\u305f\u5973\u306e\u5b50\u306b\u3057\u3066\u306f\u3001\u306a\u3093\u3060\u304b\u305a\u3044\u3076\u3093\u60b2\u3057\u305d\u3046\u3060\u306d",
+      "master_id": 4253262,
+      "genre": [
+        "Pop"
+      ],
+      "style": [],
+      "country": "Japan",
+      "year": "2026",
+      "format": [
+        "CD",
+        "Album"
+      ],
+      "label": [
+        "Geffen Records",
+        "Universal Music",
+        "Universal Music LLC",
+        "Universal Music LLC"
+      ],
+      "type": "release",
+      "barcode": [
+        "4988031888483"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/37636335-Olivia-Rodrigo-%E3%82%AA%E3%83%AA%E3%83%B4%E3%82%A3%E3%82%A2%E3%83%AD%E3%83%89%E3%83%AA%E3%82%B4-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love-%E6%81%8B%E3%81%AB%E8%90%BD%E3%81%A1%E3%81%9F",
+      "catno": "UICF-1139",
+      "thumb": "https://i.discogs.com/Fa41HHSaqR5DsfW5rYCTpu1wLfRa2KVF7GOiDRL3DBk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjM2/MzM1LTE3ODE2MDg5/NjYtNDU4NS5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/X47IWh9dC9ilPFpBEvSG5Z4Gfo6JpkjzxSBPrOrpgQU/rs:fit/g:sm/q:90/h:627/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjM2/MzM1LTE3ODE2MDg5/NjYtNDU4NS5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/37636335",
+      "community": {
+        "want": 87,
+        "have": 43
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "CD",
+          "qty": "1",
+          "descriptions": [
+            "Album"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37636425,
+      "title": "Olivia Rodrigo = \u30aa\u30ea\u30f4\u30a3\u30a2\u30fb\u30ed\u30c9\u30ea\u30b4* - You Seem Pretty Sad For A Girl So In Love = \u604b\u306b\u843d\u3061\u305f\u5973\u306e\u5b50\u306b\u3057\u3066\u306f\u3001\u306a\u3093\u3060\u304b\u305a\u3044\u3076\u3093\u60b2\u3057\u305d\u3046\u3060\u306d",
+      "master_id": 4253262,
+      "genre": [
+        "Pop"
+      ],
+      "style": [],
+      "country": "Japan",
+      "year": "2026",
+      "format": [
+        "CD",
+        "Album",
+        "Deluxe Edition",
+        "Limited Edition"
+      ],
+      "label": [
+        "Geffen Records",
+        "Universal Music",
+        "Universal Music LLC",
+        "Universal Music LLC"
+      ],
+      "type": "release",
+      "barcode": [
+        "4988031888490",
+        "[Logo Universal] UICX-1821 1 [Logo Universal]",
+        "IFPI L278",
+        "IFPI 45N0"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": "https://api.discogs.com/masters/4253262",
+      "uri": "/release/37636425-Olivia-Rodrigo-%E3%82%AA%E3%83%AA%E3%83%B4%E3%82%A3%E3%82%A2%E3%83%AD%E3%83%89%E3%83%AA%E3%82%B4-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love-%E6%81%8B%E3%81%AB%E8%90%BD%E3%81%A1%E3%81%9F",
+      "catno": "UICF-9077",
+      "thumb": "https://i.discogs.com/DgclbCryO0-gpP9wA0frosiojiOLgydqdHTAEaQCDMg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjM2/NDI1LTE3ODE2MDY3/MDUtNjUwNC5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/JgYguCFVimlWEa-cFho5R6txdu4Q9qh9Qk-hYi9W_gg/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjM2/NDI1LTE3ODE2MDY3/MDUtNjUwNC5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/37636425",
+      "community": {
+        "want": 122,
+        "have": 127
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "CD",
+          "qty": "1",
+          "text": "12\" Sleeve",
+          "descriptions": [
+            "Album",
+            "Deluxe Edition",
+            "Limited Edition"
+          ]
+        }
+      ]
+    }
+  ],
+  "master": {
+    "id": 4253262,
+    "genres": [
+      "Pop"
+    ],
+    "styles": [],
+    "main_release": 37604235,
+    "most_recent_release": 39233259,
+    "resource_url": "https://api.discogs.com/masters/4253262",
+    "uri": "https://www.discogs.com/master/4253262-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+    "versions_url": "https://api.discogs.com/masters/4253262/versions",
+    "main_release_url": "https://api.discogs.com/releases/37604235",
+    "most_recent_release_url": "https://api.discogs.com/releases/39233259",
+    "num_for_sale": 586,
+    "lowest_price": 10.99,
+    "images": [
+      {
+        "type": "secondary",
+        "uri": "https://i.discogs.com/Uwy_TH8mSQrpZnwREifGnI0-FHKqZMVQP3UzVLyo54o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjA0/MjM1LTE3ODEyNDE5/MzYtOTUzOC5qcGVn.jpeg",
+        "resource_url": "https://i.discogs.com/Uwy_TH8mSQrpZnwREifGnI0-FHKqZMVQP3UzVLyo54o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjA0/MjM1LTE3ODEyNDE5/MzYtOTUzOC5qcGVn.jpeg",
+        "uri150": "https://i.discogs.com/xa0jpGuHbghz9VG-Xkd0OjKU5KqoIUZPE7Oe9BP0RhY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjA0/MjM1LTE3ODEyNDE5/MzYtOTUzOC5qcGVn.jpeg",
+        "width": 600,
+        "height": 600
+      }
+    ],
+    "year": 2026,
+    "tracklist": [
+      {
+        "position": "1",
+        "type_": "track",
+        "artists": [
+          {
+            "name": "Olivia Rodrigo",
+            "anv": "",
+            "join": "",
+            "role": "",
+            "tracks": "",
+            "id": 7592689,
+            "resource_url": "https://api.discogs.com/artists/7592689"
+          }
+        ],
+        "title": "Drop Dead",
+        "duration": "3:44"
+      },
+      {
+        "position": "2",
+        "type_": "track",
+        "artists": [
+          {
+            "name": "Olivia Rodrigo",
+            "anv": "",
+            "join": "",
+            "role": "",
+            "tracks": "",
+            "id": 7592689,
+            "resource_url": "https://api.discogs.com/artists/7592689"
+          }
+        ],
+        "title": "Stupid Song",
+        "duration": "3:29"
+      },
+      {
+        "position": "3",
+        "type_": "track",
+        "artists": [
+          {
+            "name": "Olivia Rodrigo",
+            "anv": "",
+            "join": "",
+            "role": "",
+            "tracks": "",
+            "id": 7592689,
+            "resource_url": "https://api.discogs.com/artists/7592689"
+          }
+        ],
+        "title": "Honeybee",
+        "duration": "3:43"
+      },
+      {
+        "position": "4",
+        "type_": "track",
+        "artists": [
+          {
+            "name": "Olivia Rodrigo",
+            "anv": "",
+            "join": "",
+            "role": "",
+            "tracks": "",
+            "id": 7592689,
+            "resource_url": "https://api.discogs.com/artists/7592689"
+          }
+        ],
+        "title": "Maggots For Brains",
+        "duration": "4:00"
+      },
+      {
+        "position": "5",
+        "type_": "track",
+        "artists": [
+          {
+            "name": "Olivia Rodrigo",
+            "anv": "",
+            "join": "",
+            "role": "",
+            "tracks": "",
+            "id": 7592689,
+            "resource_url": "https://api.discogs.com/artists/7592689"
+          }
+        ],
+        "title": "U + Me = <3",
+        "duration": "4:07"
+      },
+      {
+        "position": "6",
+        "type_": "track",
+        "artists": [
+          {
+            "name": "Olivia Rodrigo",
+            "anv": "",
+            "join": "",
+            "role": "",
+            "tracks": "",
+            "id": 7592689,
+            "resource_url": "https://api.discogs.com/artists/7592689"
+          }
+        ],
+        "title": "My Way",
+        "duration": "3:00"
+      },
+      {
+        "position": "7",
+        "type_": "track",
+        "artists": [
+          {
+            "name": "Olivia Rodrigo",
+            "anv": "",
+            "join": "",
+            "role": "",
+            "tracks": "",
+            "id": 7592689,
+            "resource_url": "https://api.discogs.com/artists/7592689"
+          }
+        ],
+        "title": "Purple",
+        "duration": "4:00"
+      },
+      {
+        "position": "8",
+        "type_": "track",
+        "artists": [
+          {
+            "name": "Olivia Rodrigo",
+            "anv": "",
+            "join": "",
+            "role": "",
+            "tracks": "",
+            "id": 7592689,
+            "resource_url": "https://api.discogs.com/artists/7592689"
+          }
+        ],
+        "title": "The Cure",
+        "duration": "4:57"
+      },
+      {
+        "position": "9",
+        "type_": "track",
+        "artists": [
+          {
+            "name": "Olivia Rodrigo",
+            "anv": "",
+            "join": "",
+            "role": "",
+            "tracks": "",
+            "id": 7592689,
+            "resource_url": "https://api.discogs.com/artists/7592689"
+          }
+        ],
+        "title": "Begged",
+        "duration": "3:37"
+      },
+      {
+        "position": "10",
+        "type_": "track",
+        "artists": [
+          {
+            "name": "Olivia Rodrigo",
+            "anv": "",
+            "join": "&",
+            "role": "",
+            "tracks": "",
+            "id": 7592689,
+            "resource_url": "https://api.discogs.com/artists/7592689"
+          },
+          {
+            "name": "Robert Smith",
+            "anv": "",
+            "join": "",
+            "role": "",
+            "tracks": "",
+            "id": 73783,
+            "resource_url": "https://api.discogs.com/artists/73783"
+          }
+        ],
+        "title": "What's Wrong With Me",
+        "duration": "3:44"
+      },
+      {
+        "position": "11",
+        "type_": "track",
+        "artists": [
+          {
+            "name": "Olivia Rodrigo",
+            "anv": "",
+            "join": "",
+            "role": "",
+            "tracks": "",
+            "id": 7592689,
+            "resource_url": "https://api.discogs.com/artists/7592689"
+          }
+        ],
+        "title": "Less",
+        "duration": "3:13"
+      },
+      {
+        "position": "12",
+        "type_": "track",
+        "artists": [
+          {
+            "name": "Olivia Rodrigo",
+            "anv": "",
+            "join": "",
+            "role": "",
+            "tracks": "",
+            "id": 7592689,
+            "resource_url": "https://api.discogs.com/artists/7592689"
+          }
+        ],
+        "title": "Expectations",
+        "duration": "3:41"
+      },
+      {
+        "position": "13",
+        "type_": "track",
+        "artists": [
+          {
+            "name": "Olivia Rodrigo",
+            "anv": "",
+            "join": "",
+            "role": "",
+            "tracks": "",
+            "id": 7592689,
+            "resource_url": "https://api.discogs.com/artists/7592689"
+          }
+        ],
+        "title": "Cigarette Smoke",
+        "duration": "5:40"
+      },
+      {
+        "position": "Video",
+        "type_": "track",
+        "artists": [
+          {
+            "name": "Olivia Rodrigo",
+            "anv": "",
+            "join": "",
+            "role": "",
+            "tracks": "",
+            "id": 7592689,
+            "resource_url": "https://api.discogs.com/artists/7592689"
+          }
+        ],
+        "title": "You Seem Pretty Sad For A Girl So In Love",
+        "duration": "0:20"
+      }
+    ],
+    "artists": [
+      {
+        "name": "Olivia Rodrigo",
+        "anv": "",
+        "join": "",
+        "role": "",
+        "tracks": "",
+        "id": 7592689,
+        "resource_url": "https://api.discogs.com/artists/7592689",
+        "thumbnail_url": "https://i.discogs.com/7dhvI9wL2F4aA3mpj-loHnDBpVhpffcSw_AphQStWVU/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTc1OTI2/ODktMTc5NDU5ODE5/Ni0zMzQ1LnBuZw.jpeg"
+      }
+    ],
+    "title": "You Seem Pretty Sad For A Girl So In Love",
+    "notes": "CD:\r\n- Standard\r\n- US webstore exclusive\r\n- UK webstore exclusive\r\n- AU webstore exclusive\r\n- Target exclusive with Alternate Cover\r\n\r\nAcross every countries webstore, if there were stock of the signed art card, you may purchase it with the CD.\r\n\r\nVinyl:\r\n- 'Spark In The Dark' Black, US & EU ([url=https://www.discogs.com/release/37593093-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love]GZ[/url] / [url=https://www.discogs.com/release/38253957-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love]MPO[/url]) standard\r\n- 180-Gram Black, [url=https://www.discogs.com/release/37629882-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love]US webstore exclusive with Signed Insert[/url] / [url=https://www.discogs.com/release/37622004-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love]EU webstore exclusive[/url]\r\n- 'Carve Our Names' Picture Disc, [url=https://www.discogs.com/release/37619340-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love]US[/url] & [url=https://www.discogs.com/release/39151893-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love]EU[/url] \r\n- 'Feminine Intuition' Pink, [url=https://www.discogs.com/release/37606683-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love]Apple Music exclusive[/url] with Lenticular Cover\r\n- 'Hope Like Snow' White, [url=https://www.discogs.com/release/37685595-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love]US Target exclusive [/url] / [url=https://www.discogs.com/release/37598874-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love]EU various retailer exclusive [/url]\r\n- 'Melt With You' Starburst, [url=https://www.discogs.com/release/37652952-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love-]US[/url] & [url=https://www.discogs.com/release/37606980-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love-]EU[/url] Spotify Fans First exclusive\r\n- 'Never Looked So Blue', [url=https://www.discogs.com/release/37606098-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love]US Target exclusive[/url] / [url=https://www.discogs.com/release/37605462-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love]EU various retailer exclusive[/url] with Alternate Cover & Numbered Jacket\r\n- 'Pretty Sad' Pink, [url=https://www.discogs.com/release/37612572-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love]US Target exclusive[/url] / EU various retailer exclusive ([url=https://www.discogs.com/release/37604568-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love]GZ[/url] / [url=https://www.discogs.com/release/39233259-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love]MPO[/url]) with Alternate Cover\r\n- 'Static Lover' Blue & White Marble, [url=https://www.discogs.com/release/37606452-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love]webstore exclusive[/url] with Pop-Up Gatefold\r\n- 'Sticky Sweet' Hot Pink, US & [url=https://www.discogs.com/release/37609509-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love]EU[/url] webstore exclusive\r\n\r\n- In the US, the 180 gram black vinyl was only available with the signed insert. Elsewhere, the vinyl was sold independently with some bundles including an externally packaged art card.\r\n- The Target 'Pretty Sad' Pink release was sold at HMV's in the UK and JB Hifi's in Australia.\r\n- The Target 'Hope Like Snow' release was sold in indie stores in the UK and Australia.\r\n- In the US, the Target 'Never Looked So Blue' release initially included 5000 copies numbered copies (4500 online, 500 in store). Elsewhere, numbered copies were sold in the UK at HMV and in Australia at Cotton On, numbered as high as 10778.\r\n\r\nCassette\r\n- Baby Blue, [url=https://www.discogs.com/release/37607685-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love]webstore exclusive[/url]\r\n- Baby Pink, [url=https://www.discogs.com/release/37608978-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love]webstore exclusive[/url]\r\n- Hot Pink, [url=https://www.discogs.com/release/37644897-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love]US Urban Outfitters exclusive[/url] / [url=https://www.discogs.com/release/37699437-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love]EU webstore exclusive[/url]\r\n\r\n- In international webstores, you were able to purchase a CD sized art card with a cassette, if in stock like the CD. The US store did not allow this.\r\n- The hot pink cassette is available in HMV and New Zealand JB Hifi's, however didn't make it to Australia.",
+    "data_quality": "Correct",
+    "videos": [
+      {
+        "uri": "https://www.youtube.com/watch?v=60rlboK94mE",
+        "title": "Olivia Rodrigo - honeybee (Lyric Video)",
+        "description": "Listen to 'you seem pretty sad for a girl so in love' out now: https://OliviaRodrigo.lnk.to/girlsoinlove\nShop the collection: https://OliviaRodrigo.lnk.to/store\n\nFollow Olivia Rodrigo:\nInstagram: https://www.instagram.com/oliviarodrigo\nTwitter: https://x.",
+        "duration": 225,
+        "embed": true
+      },
+      {
+        "uri": "https://www.youtube.com/watch?v=78wrful9cVU",
+        "title": "Olivia Rodrigo - drop dead (Official Music Video)",
+        "description": "\"drop dead\" out now: https://OliviaRodrigo.lnk.to/dropdead\n\nListen to 'you seem pretty sad for a girl so in love' out now: https://OliviaRodrigo.lnk.to/girlsoinlove\nShop the collection: https://OliviaRodrigo.lnk.to/store\n\n\nDirected by Petra Collins\nShot i",
+        "duration": 251,
+        "embed": true
+      },
+      {
+        "uri": "https://www.youtube.com/watch?v=Rt9tW3cMLhI",
+        "title": "Olivia Rodrigo - stupid song (Official Music Video)",
+        "description": "Listen to 'you seem pretty sad for a girl so in love' out now: https://OliviaRodrigo.lnk.to/girlsoinlove\nShop the collection: https://OliviaRodrigo.lnk.to/store\n\nFollow Olivia Rodrigo:\nInstagram: https://www.instagram.com/oliviarodrigo\nTwitter: https://x.",
+        "duration": 217,
+        "embed": true
+      },
+      {
+        "uri": "https://www.youtube.com/watch?v=B402rKl4bUg",
+        "title": "Olivia Rodrigo - the cure (Official Music Video)",
+        "description": "\"the cure\" out now: https://OliviaRodrigo.lnk.to/thecure\nShop \"the cure\" on 7\" vinyl and cassette featuring an exclusive bonus song called \"never do\" that's not on the album: https://OliviaRodrigo.lnk.to/store\n\nListen to 'you seem pretty sad for a girl so",
+        "duration": 315,
+        "embed": true
+      },
+      {
+        "uri": "https://www.youtube.com/watch?v=mA9HZEJfmGw",
+        "title": "Olivia Rodrigo - cigarette smoke (Lyric Video)",
+        "description": "Listen to 'you seem pretty sad for a girl so in love' out now: https://OliviaRodrigo.lnk.to/girlsoinlove\nShop the collection: https://OliviaRodrigo.lnk.to/store\n\nFollow Olivia Rodrigo:\nInstagram: https://www.instagram.com/oliviarodrigo\nTwitter: https://x.",
+        "duration": 341,
+        "embed": true
+      },
+      {
+        "uri": "https://www.youtube.com/watch?v=lwiQSOaI_XE",
+        "title": "Olivia Rodrigo - maggots for brains (Lyric Video)",
+        "description": "Listen to 'you seem pretty sad for a girl so in love' out now: https://OliviaRodrigo.lnk.to/girlsoinlove\nShop the collection: https://OliviaRodrigo.lnk.to/store\n\nFollow Olivia Rodrigo:\nInstagram: https://www.instagram.com/oliviarodrigo\nTwitter: https://x.",
+        "duration": 241,
+        "embed": true
+      },
+      {
+        "uri": "https://www.youtube.com/watch?v=p-YnaSsGsPU",
+        "title": "Olivia Rodrigo - u + me = \ud83e\ude77 (Lyric Video)",
+        "description": "Listen to 'you seem pretty sad for a girl so in love' out now: https://OliviaRodrigo.lnk.to/girlsoinlove\nShop the collection: https://OliviaRodrigo.lnk.to/store\n\nFollow Olivia Rodrigo:\nInstagram: https://www.instagram.com/oliviarodrigo\nTwitter: https://x.",
+        "duration": 248,
+        "embed": true
+      },
+      {
+        "uri": "https://www.youtube.com/watch?v=aSWBaZi7UYc",
+        "title": "Olivia Rodrigo - my way (Lyric Video)",
+        "description": "Listen to 'you seem pretty sad for a girl so in love' out now: https://OliviaRodrigo.lnk.to/girlsoinlove\nShop the collection: https://OliviaRodrigo.lnk.to/store\n\nFollow Olivia Rodrigo:\nInstagram: https://www.instagram.com/oliviarodrigo\nTwitter: https://x.",
+        "duration": 181,
+        "embed": true
+      },
+      {
+        "uri": "https://www.youtube.com/watch?v=nXIXeFgBAa8",
+        "title": "Olivia Rodrigo - purple (Lyric Video)",
+        "description": "Listen to 'you seem pretty sad for a girl so in love' out now: https://OliviaRodrigo.lnk.to/girlsoinlove\nShop the collection: https://OliviaRodrigo.lnk.to/store\n\nFollow Olivia Rodrigo:\nInstagram: https://www.instagram.com/oliviarodrigo\nTwitter: https://x.",
+        "duration": 241,
+        "embed": true
+      },
+      {
+        "uri": "https://www.youtube.com/watch?v=NmGGDYyJ8tU",
+        "title": "Olivia Rodrigo - Begged (Lyric Video)",
+        "description": "Listen to 'you seem pretty sad for a girl so in love' out now: https://OliviaRodrigo.lnk.to/girlsoinlove\nShop the collection: https://OliviaRodrigo.lnk.to/store\n\nFollow Olivia Rodrigo:\nInstagram: https://www.instagram.com/oliviarodrigo\nTwitter: https://x.",
+        "duration": 225,
+        "embed": true
+      },
+      {
+        "uri": "https://www.youtube.com/watch?v=oOEGRpfitAg",
+        "title": "Olivia Rodrigo, Robert Smith - what\u2019s wrong with me (Lyric Video)",
+        "description": "Listen to 'you seem pretty sad for a girl so in love' out now: https://OliviaRodrigo.lnk.to/girlsoinlove\nShop the collection: https://OliviaRodrigo.lnk.to/store\n\nFollow Olivia Rodrigo:\nInstagram: https://www.instagram.com/oliviarodrigo\nTwitter: https://x.",
+        "duration": 227,
+        "embed": true
+      },
+      {
+        "uri": "https://www.youtube.com/watch?v=Z4BGtpcp1Jg",
+        "title": "Olivia Rodrigo - less (Lyric Video)",
+        "description": "Listen to 'you seem pretty sad for a girl so in love' out now: https://OliviaRodrigo.lnk.to/girlsoinlove\nShop the collection: https://OliviaRodrigo.lnk.to/store\n\nFollow Olivia Rodrigo:\nInstagram: https://www.instagram.com/oliviarodrigo\nTwitter: https://x.",
+        "duration": 194,
+        "embed": true
+      },
+      {
+        "uri": "https://www.youtube.com/watch?v=nBv5BzFpvvE",
+        "title": "Olivia Rodrigo - expectations (Lyric Video)",
+        "description": "Listen to 'you seem pretty sad for a girl so in love' out now: https://OliviaRodrigo.lnk.to/girlsoinlove\nShop the collection: https://OliviaRodrigo.lnk.to/store\n\nFollow Olivia Rodrigo:\nInstagram: https://www.instagram.com/oliviarodrigo\nTwitter: https://x.",
+        "duration": 223,
+        "embed": true
+      }
+    ]
+  },
+  "discogs_release_id": 4253262,
+  "genres": [
+    {
+      "name": "Pop",
+      "kind": "genre",
+      "source": "discogs_search"
+    }
+  ]
+}

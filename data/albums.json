@@ -2179,8 +2179,14 @@
       "Olivia Rodrigo"
     ],
     "cover_url": "https://i.scdn.co/image/ab67616d0000b2735cf234eeb7a2edf44bf64a46",
-    "discogs_release_id": null,
-    "genres": [],
+    "discogs_release_id": 4253262,
+    "genres": [
+      {
+        "kind": "genre",
+        "name": "Pop",
+        "source": "discogs_search"
+      }
+    ],
     "id": "3WZZF72ihlKPZBS4zSsNHl",
     "release_date": "2026-06-12",
     "release_year": 2026,
