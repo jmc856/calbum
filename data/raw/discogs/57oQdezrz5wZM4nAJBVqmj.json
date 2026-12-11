@@ -1,0 +1,126 @@
+{
+  "step": "search",
+  "query": {
+    "upc": "093624815266",
+    "artist": "Heathers",
+    "title": "Awesome",
+    "year": 2026
+  },
+  "results": [
+    {
+      "id": 38880720,
+      "title": "Heathers - Awesome",
+      "master_id": 0,
+      "genre": [
+        "Rock"
+      ],
+      "style": [
+        "Garage Rock"
+      ],
+      "country": "Worldwide",
+      "year": "2026",
+      "format": [
+        "File",
+        "AAC",
+        "Stereo"
+      ],
+      "label": [
+        "Not On Label (Heathers Self-released)",
+        "Heathers"
+      ],
+      "type": "release",
+      "barcode": [],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": null,
+      "uri": "/release/38880720-Heathers-Awesome",
+      "catno": "none",
+      "thumb": "https://i.discogs.com/qyBQw7CeRw_sRnSAdW3Ejw52DurRK2xTOPU6LjjA9iM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4ODgw/NzIwLTE3OTM0NzA3/NDYtMzA3NC5wbmc.jpeg",
+      "cover_image": "https://i.discogs.com/hYB7ID6yvKLJ-REmitpiotNADp9DrLbaKozHI6JFjiw/rs:fit/g:sm/q:90/h:592/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4ODgw/NzIwLTE3OTM0NzA3/NDYtMzA3NC5wbmc.jpeg",
+      "resource_url": "https://api.discogs.com/releases/38880720",
+      "community": {
+        "want": 4,
+        "have": 3
+      },
+      "format_quantity": 0,
+      "formats": [
+        {
+          "name": "File",
+          "qty": "14",
+          "descriptions": [
+            "AAC",
+            "Stereo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 39189123,
+      "title": "Heathers - Awesome",
+      "master_id": 0,
+      "genre": [
+        "Rock"
+      ],
+      "style": [
+        "Garage Rock",
+        "Indie Rock"
+      ],
+      "country": "US",
+      "year": "2026",
+      "format": [
+        "Vinyl",
+        "LP",
+        "Stereo"
+      ],
+      "label": [
+        "Warner Records",
+        "Warner/Chappell Music"
+      ],
+      "type": "release",
+      "barcode": [
+        "093624814733"
+      ],
+      "user_data": {
+        "in_wantlist": false,
+        "in_collection": false
+      },
+      "master_url": null,
+      "uri": "/release/39189123-Heathers-Awesome",
+      "catno": "093624815563",
+      "thumb": "https://i.discogs.com/BawsHz9I_aZtxKjvrIzkBBFl2k6Gi36lZBFq095BHog/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTg5/MTIzLTE3OTU5ODg2/NDUtMTY3NS5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/CPMkBr5axSi4sxwqk0A9ETMrxniTQICjjr9w7oiH82Y/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTg5/MTIzLTE3OTU5ODg2/NDUtMTY3NS5qcGVn.jpeg",
+      "resource_url": "https://api.discogs.com/releases/39189123",
+      "community": {
+        "want": 3,
+        "have": 7
+      },
+      "format_quantity": 1,
+      "formats": [
+        {
+          "name": "Vinyl",
+          "qty": "1",
+          "descriptions": [
+            "LP",
+            "Stereo"
+          ]
+        }
+      ]
+    }
+  ],
+  "master": null,
+  "discogs_release_id": null,
+  "genres": [
+    {
+      "name": "Rock",
+      "kind": "genre",
+      "source": "discogs_search"
+    },
+    {
+      "name": "Garage Rock",
+      "kind": "style",
+      "source": "discogs_search"
+    }
+  ]
+}

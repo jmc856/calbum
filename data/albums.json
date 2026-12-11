@@ -2749,7 +2749,18 @@
     ],
     "cover_url": "https://i.scdn.co/image/ab67616d0000b27344d009bd3e503c2fa7ebb10b",
     "discogs_release_id": null,
-    "genres": [],
+    "genres": [
+      {
+        "kind": "genre",
+        "name": "Rock",
+        "source": "discogs_search"
+      },
+      {
+        "kind": "style",
+        "name": "Garage Rock",
+        "source": "discogs_search"
+      }
+    ],
     "id": "57oQdezrz5wZM4nAJBVqmj",
     "release_date": "2026-10-30",
     "release_year": 2026,
