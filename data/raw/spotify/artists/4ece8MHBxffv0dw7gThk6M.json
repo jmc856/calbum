@@ -1,0 +1,27 @@
+{
+  "external_urls": {
+    "spotify": "https://open.spotify.com/artist/4ece8MHBxffv0dw7gThk6M"
+  },
+  "href": "https://api.spotify.com/v1/artists/4ece8MHBxffv0dw7gThk6M",
+  "id": "4ece8MHBxffv0dw7gThk6M",
+  "images": [
+    {
+      "url": "https://i.scdn.co/image/ab6761610000e5ebc9b581439d899ca67c396640",
+      "height": 640,
+      "width": 640
+    },
+    {
+      "url": "https://i.scdn.co/image/ab67616100005174c9b581439d899ca67c396640",
+      "height": 320,
+      "width": 320
+    },
+    {
+      "url": "https://i.scdn.co/image/ab6761610000f178c9b581439d899ca67c396640",
+      "height": 160,
+      "width": 160
+    }
+  ],
+  "name": "Heathers",
+  "type": "artist",
+  "uri": "spotify:artist:4ece8MHBxffv0dw7gThk6M"
+}
